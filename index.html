@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You've been unsubscribed — Treasure Data</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="header">
+      <img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' fill='white'%3E%3Ctext x='0' y='30' font-family='Arial%2C sans-serif' font-size='22' font-weight='bold'%3ETreasure Data%3C/text%3E%3C/svg%3E" alt="Treasure Data" />
+    </header>
+
+    <!-- Hero -->
+    <main class="hero">
+      <div class="hero-inner">
+
+        <!-- Confirmation icon -->
+        <div class="check-circle" id="check-circle">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 21L17 28L30 13" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <p class="eyebrow">Unsubscribe confirmed</p>
+        <h1 class="headline">You've been unsubscribed.</h1>
+        <p class="subhead">
+          We've removed <strong id="email-display">your email address</strong> from our
+          marketing communications. You won't receive any further emails from us.
+        </p>
+
+        <!-- Resubscribe panel -->
+        <div class="resubscribe-panel" id="resubscribe-panel">
+          <p class="resubscribe-prompt">Changed your mind?</p>
+          <button class="resubscribe-btn" id="resubscribe-btn">
+            Re-subscribe to emails
+          </button>
+          <p class="resubscribe-note">
+            You can re-subscribe at any time. We'll only send you relevant content.
+          </p>
+        </div>
+
+        <!-- Success state (hidden by default) -->
+        <div class="resubscribed-state hidden" id="resubscribed-state">
+          <p class="resubscribed-msg">✓ You're back on the list. Welcome back!</p>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- What you'll miss strip -->
+    <section class="features">
+      <div class="feature">
+        <div class="feature-icon">📊</div>
+        <p class="feature-title">Product updates</p>
+        <p class="feature-desc">New features and platform improvements sent monthly</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🎁</div>
+        <p class="feature-title">Exclusive offers</p>
+        <p class="feature-desc">Members-only discounts and early access programs</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📖</div>
+        <p class="feature-title">Industry insights</p>
+        <p class="feature-desc">Curated CDP and data analytics content</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2026 Treasure Data, Inc. · 2000 Bridge Pkwy, Redwood City, CA 94065</p>
+      <p>
+        <a href="#">Privacy Policy</a> ·
+        <a href="#">Terms of Service</a> ·
+        <a href="#">Contact Us</a>
+      </p>
+    </footer>
+
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
